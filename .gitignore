@@ -1,0 +1,34 @@
+# 忽略原始数据和测序文件
+*.sra
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# 忽略比对产生的巨大中间文件
+*.sam
+*.bam
+*.bai
+*.cram
+
+# 忽略结果文件 (GitHub 只存代码，不存数据)
+*.bw
+*.bigWig
+*.bed
+*.peak
+*.xls
+*.html
+*.json
+*.log
+
+# 忽略脚本生成的文件夹
+02_clean_data/
+qc_stats/
+raw_data/
+result/
+temp/
+
+# 忽略系统和编辑器缓存
+.DS_Store
+.vscode/
+__pycache__/
